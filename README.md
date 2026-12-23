@@ -76,11 +76,12 @@ Always learning, automating, and building better solutions.
 **Bachelor of Technology (B.Tech)**
 
 Madanapalle Institute of Technology & Science(MITS)\
+Computer Science & Engineering\
 📅 2017 – 2021
 
 ## 🚀 Public Projects
 
-- [cloud-native-app-deployment]https://github.com/harishraju515/cloud-native-app-deployment
+- [cloud-native-app-deployment](https://github.com/harishraju515/cloud-native-app-deployment)
 
 ## 📊 GitHub Activity
 
