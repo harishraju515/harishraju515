@@ -5,76 +5,89 @@
 
 # Hi 👋, I'm Harish Raju Muppala
 
-### Cloud & DevOps Engineer | AWS | Azure | Terraform | Ansible | Kubernetes
+### Cloud & DevOps Engineer | 5+ Years of Experience | Microsoft Azure | Terraform | Kubernetes | Ansible | CI/CD
 
-Cloud and DevOps enthusiast focused on cloud infrastructure, automation, Infrastructure as Code and CI/CD practices. I enjoy working with modern cloud technologies, streamlining deployments, and building scalable and reliable infrastructure.
+I'm a Cloud & DevOps professional with 5+ years of experience in cloud technologies, infrastructure automation, and DevOps practices. Passionate about building, automating, and managing scalable and reliable cloud infrastructure.
 
-\
+My expertise and interests include Microsoft Azure, Infrastructure as Code (IaC), Terraform, Ansible, CI/CD Automation, Kubernetes, Containerization, and Configuration Management.
 
+I enjoy automating repetitive tasks, optimizing deployment workflows, improving infrastructure reliability, and exploring emerging technologies to build efficient and scalable solutions.
+
+Always learning, automating, and building better solutions.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge)](https://linkedin.com/in/harish-raju-muppala-2a5676146/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/harishraju515)
+
+**Resume** : [Harish_Raju_Muppala.pdf](https://github.com/harishraju515/user-attachments/raw/refs/heads/main/Harish_Raju_Muppala.pdf)
 
 ## 👨‍💻 About Me
 
-- Currently associated with **Fractal**, working in Cloud & Data Technology.
-- Previously associated with **Knowledge Lens (A Rockwell Automation Company)**.
-- Interested in cloud infrastructure, DevOps engineering and automation.
-- Experienced with cloud and infrastructure concepts across AWS and Azure.
-- Exploring Infrastructure as Code using Terraform and configuration management using Ansible.
-- Interested in Kubernetes, CI/CD pipelines and database administration.
-- Based in India.
+- Currently working at Fractal Analytics, contributing to Cloud & Data Technology initiatives.
+- Previously worked at Rockwell Automation Company, gaining experience in enterprise technology environments.
+- Skilled in cloud infrastructure concepts, particularly Microsoft Azure, cloud resource management, and infrastructure operations.
+- Experienced in Infrastructure as Code (IaC), infrastructure provisioning, and configuration management using Terraform and Ansible.
+- Passionate about infrastructure monitoring, troubleshooting, performance optimization, and maintaining reliable cloud environments.
+- Interested in DevSecOps, cloud security, automation, and operational excellence.
+- Based in Bengaluru, India.continuously exploring emerging technologies and modern DevOps practices.
 
 ## 🛠️ Technologies & Tools
 
 **Cloud Platforms**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=aws,azure](https://skillicons.dev/icons?i=aws,azure)" height="48" />
-\</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=azure,aws" height="48"/>
+</p>
 
 **Containers & CI/CD**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=docker,kubernetes,jenkins,git,github](https://skillicons.dev/icons?i=docker,kubernetes,jenkins,git,github)" height="48" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,jenkins" height="48"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" height="48" alt="Helm"/>
+</p>
 
-**Infrastructure as Code & Automation**
+**Infrastructure as Code & Scripting**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=terraform,ansible](https://skillicons.dev/icons?i=terraform,ansible)" height="48" /> \</p>
+![Automation](https://skillicons.dev/icons?i=linux,bash,python,terraform,ansible)
 
-**Databases**
+**Monitoring & Security**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres](https://skillicons.dev/icons?i=postgres)" height="48" /> \</p>
+![Monitoring](https://skillicons.dev/icons?i=prometheus,grafana)
+
+**Databases & MLOps**
+
+![Databases](https://skillicons.dev/icons?i=mongodb,postgres,redis)
 
 ## 💼 Professional Experience
 
-| Organization                         | Domain                  |
-| ------------------------------------ | ----------------------- |
-| Fractal                              | Cloud & Data Technology |
-| Knowledge Lens (Rockwell Automation) | Technology              |
+| Company | Role | Period |
+|---|---|---|
+| fractal Analytics | DevOps Engineer | Feb 2025 – Present |
+| Rockwell Automation | Senior Software Engineer | June 2021 – Jan 2025 |
+
+## 🏆 Certifications
+
+- Microsoft: Designing and Implementing Microsoft DevOps Solutions (AZ-400)
+- Github Actions (GH-200) From Microsoft
+- Fractal Certified Claude Architect
+- Fractal Certified DevOps Engineer
 
 ## 🎓 Education
 
 **Bachelor of Technology (B.Tech)**
 
-Madanapalle Institute of Technology & Science
-
-## 🏆 Certifications
-
-*Add your verified professional certifications here.*
+Madanapalle Institute of Technology & Science(MITS)\
+📅 2017 – 2021
 
 ## 🚀 Public Projects
 
-*Add your GitHub repositories and noteworthy projects here.*
+- [cloud-native-app-deployment]https://github.com/harishraju515/cloud-native-app-deployment
 
 ## 📊 GitHub Activity
 
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harishraju515&show_icons=true&theme=tokyonight)](https://github.com/harishraju515)
 
-
-
-
-
+[![GitHub Streak](https://streak-stats.demolab.com?user=harishraju515&theme=tokyonight)](https://github.com/harishraju515)
 
 ---
 
-\<div align="center">
-
-**Build smarter. Automate continuously. Keep learning. 🚀**
-
-\</div>
+<div align="center">Building the Future with Cloud, Automation & DevOps.</div>
